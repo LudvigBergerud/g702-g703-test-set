@@ -38,4 +38,4 @@ PayAppCheck. We make and sell software for these forms, so we have an interest i
 
 ## Licence
 
-The data is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, and name PayAppCheck as the source. The two scripts are free to use without conditions (CC0). This is test data, not legal or accounting advice.
+The data, the Excel files and `blank-form.xlsx` are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, and name PayAppCheck as the source. The two scripts are free to use without conditions (CC0). This is test data, not legal or accounting advice.

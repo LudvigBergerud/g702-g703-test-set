@@ -87,10 +87,10 @@ Some forms also have a column I, for retainage line by line. It is not used here
 
 The figures after a mistake follow from it, as they do in a spreadsheet. If G is wrong on a line, the total of G and Line 4 are worked out from the wrong G. So exactly one check fails on each wrong form. A program that compares more things than `check.py` can report a second one beside it. That is not a false alarm.
 
-Every planted mistake is larger than one dollar, so a program that forgives rounding should find it too.
+Every planted mistake in money is larger than one dollar, and the wrong percent in `form-02` is 6 points off, so a program that forgives rounding should find them too.
 
 ## The Excel files
 
 * Formulas are kept. Where the mistake stands in a formula cell, the wrong figure is typed over the formula.
-* The sheet `Other figures` holds what a G702 and a G703 do not show: the change order list, and the figures from the previous application. The mistakes in forms 15, 17 and 20 can only be proved with it.
+* The sheet `Other figures` holds what this Excel form has no room for: the change order additions and deductions, which a real G702 shows in its change order summary, and the figures from the previous application. The mistakes in forms 15, 17 and 20 can only be proved with it.
 * The form has a check row of its own under Line 9. It is filled when a spreadsheet program opens the file, and it gives some of the answers away. Leave it out if you test a program that reads text.

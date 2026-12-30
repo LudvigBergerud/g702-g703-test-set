@@ -50,6 +50,21 @@ def same(text, value):
     return text == value if isinstance(value, str) else Decimal(text) == value
 
 
+def load(name):
+    return json.loads((DATA / "json" / f"{name}.json").read_text(encoding="utf-8"), parse_float=Decimal, parse_int=Decimal)
+
+
+def label_is_true(label, form):
+    """The form holds the wrong figure the label names, and its twin holds the right one."""
+    if label["ties"] == "yes":
+        return True
+    def figure(f):
+        place = next(x for x in f["lines"] if x["item_no"] == label["item_no"]) if label["item_no"] else f
+        return place[label["wrong_field"]]
+    printed, correct = Decimal(label["printed"]), Decimal(label["correct"])
+    return printed != correct and figure(form) == printed and figure(load(label["twin"])) == correct
+
+
 def excel_matches(form):
     import openpyxl
     book = openpyxl.load_workbook(DATA / "excel" / f"{form['form_id']}.xlsx", data_only=True)
@@ -75,12 +90,12 @@ def main():
     labels = rows("labels.csv")
     for label in labels:
         name = label["form_id"]
-        form = json.loads((DATA / "json" / f"{name}.json").read_text(encoding="utf-8"), parse_float=Decimal, parse_int=Decimal)
+        form = load(name)
         found = failed_checks(form)
         # A scheduled value that is wrong shows in the total of column C, so that check carries no item number.
         item = "" if label["check_that_fails"] == "column_c_to_line_3" else label["item_no"]
         wanted = [] if label["ties"] == "yes" else [(label["check_that_fails"], item)]
-        ok = [p[:2] for p in found] == wanted
+        ok = [p[:2] for p in found] == wanted and label_is_true(label, form)
         ok &= all(same(csv_forms[name][k], v) for k, v in form.items() if k != "lines")
         mine = [r for r in csv_lines if r["form_id"] == name]
         ok &= len(mine) == len(form["lines"]) and all(same(r[k], v) for r, x in zip(mine, form["lines"]) for k, v in x.items())
