@@ -34,7 +34,7 @@ The forms are small, 7 to 14 lines, and clean. There are no scans, no photos and
 
 ## Who made it
 
-PayAppCheck. We make and sell software for these forms, so we have an interest in them. The blank form is our [free G702/G703 Excel template](https://payappcheck.com/guides/g702-g703-excel-template). If you have a real one to check, there is a [pay application checker](https://payappcheck.com/check).
+PayAppCheck. We make and sell software for these forms, so we have an interest in them. The forms and the scripts were made with help from an AI tool, and `check.py` works out every figure again. The blank form is our [free G702/G703 Excel template](https://payappcheck.com/guides/g702-g703-excel-template). If you have a real one to check, there is a [pay application checker](https://payappcheck.com/check).
 
 ## Licence
 
