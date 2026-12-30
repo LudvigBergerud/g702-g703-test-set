@@ -6,11 +6,14 @@ This is a small set for testing anything that reads or checks such forms: a pars
 
 Everything here is made up. No project, company or amount is real. The layout is AIA-style. It is not an AIA form, and we are not affiliated with the AIA.
 
+The set has [a page of its own](https://ludvigbergerud.github.io/g702-g703-test-set/) with every form, what it tests and its files.
+
 ## What is in it
 
 | File | What it holds |
 |---|---|
 | `data/json/` | One file for each form, without the answer |
+| `data/csv/` | One file for each form, one printed figure in each row |
 | `data/excel/` | The same forms, typed into a free Excel form |
 | `data/forms.csv` | One row for each form: the summary and the column totals |
 | `data/lines.csv` | One row for each line of work |
@@ -26,7 +29,7 @@ python check.py
 
 It works out every figure again. It must find nothing wrong on the 12 right forms, and on the other 12 only the mistake in `labels.csv`. It needs nothing but Python. If openpyxl is installed, it reads the Excel files too.
 
-`make.py` writes the whole `data` folder again.
+`make.py` writes the whole `data` folder again, and `make_page.py` writes `index.html` from it.
 
 ## What it is not
 
@@ -38,4 +41,4 @@ PayAppCheck. We make and sell software for these forms, so we have an interest i
 
 ## Licence
 
-The data, the Excel files and `blank-form.xlsx` are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, and name PayAppCheck as the source. The two scripts are free to use without conditions (CC0). This is test data, not legal or accounting advice.
+The data, the Excel files and `blank-form.xlsx` are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, and name PayAppCheck as the source. The scripts are free to use without conditions (CC0). This is test data, not legal or accounting advice.

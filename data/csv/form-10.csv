@@ -1,0 +1,109 @@
+item_no,field,value
+,project,Invented Bus Depot
+,contractor,Example Concrete Co. (invented)
+,owner,Example General Contractor (invented)
+,application_no,4
+,period_to,2026-07-31
+,currency,USD
+,total_c,380400.00
+,total_d,236410.00
+,total_e,62160.00
+,total_f,3590.00
+,total_g,302160.00
+,total_h,78240.00
+,change_order_additions,8700.00
+,change_order_deductions,6300.00
+,line_1_original_contract_sum,378000.00
+,line_2_net_change_orders,2400.00
+,line_3_contract_sum_to_date,380400.00
+,line_4_completed_and_stored,302160.00
+,retainage_rate_percent,10.00
+,line_5a_retainage_on_work,29857.00
+,line_5b_retainage_on_stored,359.00
+,line_5_retainage,30216.00
+,line_6_earned_less_retainage,271944.00
+,previous_line_6,217269.00
+,line_7_previous_certificates,217269.00
+,line_8_current_payment_due,54675.00
+,line_9_balance_to_finish,108456.00
+1,description,Mobilization
+1,c_scheduled_value,9500.00
+1,d_previous,9500.00
+1,e_this_period,0.00
+1,f_stored,0.00
+1,g_total,9500.00
+1,percent_complete,100.00
+1,h_balance,0.00
+1,previous_d_plus_e,9500.00
+2,description,Excavation and base
+2,c_scheduled_value,63250.00
+2,d_previous,63250.00
+2,e_this_period,0.00
+2,f_stored,0.00
+2,g_total,63250.00
+2,percent_complete,100.00
+2,h_balance,0.00
+2,previous_d_plus_e,63250.00
+3,description,Formwork
+3,c_scheduled_value,54000.00
+3,d_previous,40500.00
+3,e_this_period,8100.00
+3,f_stored,0.00
+3,g_total,48600.00
+3,percent_complete,90.00
+3,h_balance,5400.00
+3,previous_d_plus_e,40500.00
+4,description,Reinforcing steel
+4,c_scheduled_value,71800.00
+4,d_previous,50260.00
+4,e_this_period,10770.00
+4,f_stored,3590.00
+4,g_total,64620.00
+4,percent_complete,90.00
+4,h_balance,7180.00
+4,previous_d_plus_e,50260.00
+5,description,Slab on grade
+5,c_scheduled_value,128400.00
+5,d_previous,64200.00
+5,e_this_period,38520.00
+5,f_stored,0.00
+5,g_total,102720.00
+5,percent_complete,80.00
+5,h_balance,25680.00
+5,previous_d_plus_e,64200.00
+6,description,Curbs and walks
+6,c_scheduled_value,36900.00
+6,d_previous,0.00
+6,e_this_period,11070.00
+6,f_stored,0.00
+6,g_total,11070.00
+6,percent_complete,30.00
+6,h_balance,25830.00
+6,previous_d_plus_e,0.00
+7,description,Sealing and joints
+7,c_scheduled_value,14150.00
+7,d_previous,0.00
+7,e_this_period,0.00
+7,f_stored,0.00
+7,g_total,0.00
+7,percent_complete,0.00
+7,h_balance,14150.00
+7,previous_d_plus_e,0.00
+CO1,description,Extra footing
+CO1,c_scheduled_value,8700.00
+CO1,d_previous,8700.00
+CO1,e_this_period,0.00
+CO1,f_stored,0.00
+CO1,g_total,8700.00
+CO1,percent_complete,100.00
+CO1,h_balance,0.00
+CO1,previous_d_plus_e,8700.00
+CO2,description,Credit for deleted ramp
+CO2,c_scheduled_value,-6300.00
+CO2,d_previous,0.00
+CO2,e_this_period,-6300.00
+CO2,f_stored,0.00
+CO2,g_total,-6300.00
+CO2,percent_complete,100.00
+CO2,h_balance,0.00
+CO2,previous_d_plus_e,0.00

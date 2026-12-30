@@ -1,0 +1,100 @@
+item_no,field,value
+,project,Invented Warehouse
+,contractor,Example Electrical Co. (invented)
+,owner,Example General Contractor (invented)
+,application_no,2
+,period_to,2026-06-30
+,currency,USD
+,total_c,395850.00
+,total_d,44715.00
+,total_e,94200.00
+,total_f,66440.00
+,total_g,205355.00
+,total_h,190495.00
+,change_order_additions,16400.00
+,change_order_deductions,0.00
+,line_1_original_contract_sum,379450.00
+,line_2_net_change_orders,16400.00
+,line_3_contract_sum_to_date,395850.00
+,line_4_completed_and_stored,205355.00
+,retainage_rate_percent,10.00
+,line_5a_retainage_on_work,13891.50
+,line_5b_retainage_on_stored,6644.00
+,line_5_retainage,20535.50
+,line_6_earned_less_retainage,184819.50
+,previous_line_6,65218.50
+,line_7_previous_certificates,65218.50
+,line_8_current_payment_due,119601.00
+,line_9_balance_to_finish,211030.50
+1,description,Mobilization
+1,c_scheduled_value,5000.00
+1,d_previous,5000.00
+1,e_this_period,0.00
+1,f_stored,0.00
+1,g_total,5000.00
+1,percent_complete,100.00
+1,h_balance,0.00
+1,previous_d_plus_e,5000.00
+2,description,Site lighting
+2,c_scheduled_value,38400.00
+2,d_previous,11520.00
+2,e_this_period,15360.00
+2,f_stored,0.00
+2,g_total,26880.00
+2,percent_complete,70.00
+2,h_balance,11520.00
+2,previous_d_plus_e,11520.00
+3,description,Switchgear
+3,c_scheduled_value,92500.00
+3,d_previous,0.00
+3,e_this_period,27750.00
+3,f_stored,46250.00
+3,g_total,74000.00
+3,percent_complete,80.00
+3,h_balance,18500.00
+3,previous_d_plus_e,0.00
+4,description,Branch wiring
+4,c_scheduled_value,118600.00
+4,d_previous,23720.00
+4,e_this_period,35580.00
+4,f_stored,0.00
+4,g_total,59300.00
+4,percent_complete,50.00
+4,h_balance,59300.00
+4,previous_d_plus_e,23720.00
+5,description,Light fixtures
+5,c_scheduled_value,67300.00
+5,d_previous,0.00
+5,e_this_period,0.00
+5,f_stored,20190.00
+5,g_total,20190.00
+5,percent_complete,30.00
+5,h_balance,47110.00
+5,previous_d_plus_e,0.00
+6,description,Fire alarm
+6,c_scheduled_value,44750.00
+6,d_previous,4475.00
+6,e_this_period,8950.00
+6,f_stored,0.00
+6,g_total,13425.00
+6,percent_complete,30.00
+6,h_balance,31325.00
+6,previous_d_plus_e,4475.00
+7,description,Testing and commissioning
+7,c_scheduled_value,12900.00
+7,d_previous,0.00
+7,e_this_period,0.00
+7,f_stored,0.00
+7,g_total,0.00
+7,percent_complete,0.00
+7,h_balance,12900.00
+7,previous_d_plus_e,0.00
+CO1,description,Loading dock heaters
+CO1,c_scheduled_value,16400.00
+CO1,d_previous,0.00
+CO1,e_this_period,6560.00
+CO1,f_stored,0.00
+CO1,g_total,6560.00
+CO1,percent_complete,40.00
+CO1,h_balance,9840.00
+CO1,previous_d_plus_e,0.00

@@ -99,6 +99,10 @@ def main():
         ok &= all(same(csv_forms[name][k], v) for k, v in form.items() if k != "lines")
         mine = [r for r in csv_lines if r["form_id"] == name]
         ok &= len(mine) == len(form["lines"]) and all(same(r[k], v) for r, x in zip(mine, form["lines"]) for k, v in x.items())
+        parts = [("", form), *((x["item_no"], x) for x in form["lines"])]
+        flat = {(r["item_no"], r["field"]): r["value"] for r in rows(f"csv/{name}.csv")}
+        figures = {(i, k): v for i, part in parts for k, v in part.items() if k not in ("item_no", "form_id", "lines")}
+        ok &= flat.keys() == figures.keys() and all(same(flat[k], v) for k, v in figures.items())
         ok &= not excel or excel_matches(form)
         bad += not ok
         told = "ties" if not found else "; ".join(f"{c}{' item ' + i if i else ''}: printed {a:,.2f}, worked out {b:,.2f}" for c, i, a, b in found)

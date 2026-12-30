@@ -57,6 +57,16 @@ Half a cent is rounded up. Percent complete has two decimals.
 
 Some forms also have a column I, for retainage line by line. It is not used here, because each form holds one rate for the whole contract.
 
+## One form in one CSV file (`data/csv/`)
+
+One printed figure in each row, for comparing with what a program has read.
+
+| Field | Meaning |
+|---|---|
+| `item_no` | The line of work. Empty for the summary, the totals and the names |
+| `field` | The name of the field, as above |
+| `value` | What the form says |
+
 ## The answers (`labels.csv`)
 
 | Field | Meaning |

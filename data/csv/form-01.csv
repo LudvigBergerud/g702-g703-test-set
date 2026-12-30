@@ -1,0 +1,91 @@
+item_no,field,value
+,project,Invented School Gym Floor
+,contractor,Example Flooring Co. (invented)
+,owner,Example General Contractor (invented)
+,application_no,1
+,period_to,2026-03-31
+,currency,USD
+,total_c,142500.00
+,total_d,0.00
+,total_e,25900.00
+,total_f,40600.00
+,total_g,66500.00
+,total_h,76000.00
+,change_order_additions,0.00
+,change_order_deductions,0.00
+,line_1_original_contract_sum,142500.00
+,line_2_net_change_orders,0.00
+,line_3_contract_sum_to_date,142500.00
+,line_4_completed_and_stored,66500.00
+,retainage_rate_percent,10.00
+,line_5a_retainage_on_work,2590.00
+,line_5b_retainage_on_stored,4060.00
+,line_5_retainage,6650.00
+,line_6_earned_less_retainage,59850.00
+,previous_line_6,0.00
+,line_7_previous_certificates,0.00
+,line_8_current_payment_due,59850.00
+,line_9_balance_to_finish,82650.00
+1,description,Mobilization and submittals
+1,c_scheduled_value,4200.00
+1,d_previous,0.00
+1,e_this_period,4200.00
+1,f_stored,0.00
+1,g_total,4200.00
+1,percent_complete,100.00
+1,h_balance,0.00
+1,previous_d_plus_e,0.00
+2,description,Floor demolition
+2,c_scheduled_value,11800.00
+2,d_previous,0.00
+2,e_this_period,11800.00
+2,f_stored,0.00
+2,g_total,11800.00
+2,percent_complete,100.00
+2,h_balance,0.00
+2,previous_d_plus_e,0.00
+3,description,Slab grinding and leveling
+3,c_scheduled_value,16500.00
+3,d_previous,0.00
+3,e_this_period,9900.00
+3,f_stored,0.00
+3,g_total,9900.00
+3,percent_complete,60.00
+3,h_balance,6600.00
+3,previous_d_plus_e,0.00
+4,description,Maple flooring
+4,c_scheduled_value,58000.00
+4,d_previous,0.00
+4,e_this_period,0.00
+4,f_stored,40600.00
+4,g_total,40600.00
+4,percent_complete,70.00
+4,h_balance,17400.00
+4,previous_d_plus_e,0.00
+5,description,Installation and sanding
+5,c_scheduled_value,37250.00
+5,d_previous,0.00
+5,e_this_period,0.00
+5,f_stored,0.00
+5,g_total,0.00
+5,percent_complete,0.00
+5,h_balance,37250.00
+5,previous_d_plus_e,0.00
+6,description,Game lines and finish
+6,c_scheduled_value,12400.00
+6,d_previous,0.00
+6,e_this_period,0.00
+6,f_stored,0.00
+6,g_total,0.00
+6,percent_complete,0.00
+6,h_balance,12400.00
+6,previous_d_plus_e,0.00
+7,description,Cleanup and closeout
+7,c_scheduled_value,2350.00
+7,d_previous,0.00
+7,e_this_period,0.00
+7,f_stored,0.00
+7,g_total,0.00
+7,percent_complete,0.00
+7,h_balance,2350.00
+7,previous_d_plus_e,0.00

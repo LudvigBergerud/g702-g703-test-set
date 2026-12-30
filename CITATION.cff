@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this data, please cite it as below.
+type: dataset
+title: "G702/G703 test set: 24 invented pay applications"
+abstract: >-
+  24 invented AIA-style G702/G703 pay applications as JSON, CSV and Excel.
+  12 add up and 12 hold one planted, labelled mistake. For testing software
+  that reads or checks such forms.
+authors:
+  - name: PayAppCheck
+    website: https://payappcheck.com/
+date-released: 2026-12-30
+license: CC-BY-4.0
+url: https://ludvigbergerud.github.io/g702-g703-test-set/
+repository-code: https://github.com/LudvigBergerud/g702-g703-test-set
+keywords:
+  - G702
+  - G703
+  - pay application
+  - construction billing
+  - retainage
+  - synthetic data
+  - document AI

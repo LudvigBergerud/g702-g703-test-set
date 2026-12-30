@@ -277,7 +277,7 @@ def write_csv(name, rows):
 
 def main():
     shutil.rmtree(DATA, ignore_errors=True)
-    for folder in ("json", "excel"):
+    for folder in ("json", "csv", "excel"):
         (DATA / folder).mkdir(parents=True)
     all_forms, all_lines, labels = [], [], []
     for n, project in enumerate(PROJECTS, 1):
@@ -296,6 +296,8 @@ def main():
             text = json.dumps(body, indent=2, default=float)
             (DATA / "json" / f"{form_id}.json").write_text(text + "\n", encoding="utf-8", newline="\n")
             write_excel(DATA / "excel" / f"{form_id}.xlsx", form, lines, planted)
+            write_csv(f"csv/{form_id}.csv", [{"item_no": item, "field": k, "value": v} for item, part in
+                                             (("", form), *((x["item_no"], x) for x in lines)) for k, v in part.items() if k != "item_no"])
     write_csv("forms.csv", all_forms)
     write_csv("lines.csv", all_lines)
     write_csv("labels.csv", labels)

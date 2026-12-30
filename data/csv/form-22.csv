@@ -1,0 +1,91 @@
+item_no,field,value
+,project,Invented Museum Storage
+,contractor,Example Steel Co. (invented)
+,owner,Example General Contractor (invented)
+,application_no,8
+,period_to,2026-10-31
+,currency,USD
+,total_c,335150.00
+,total_d,332375.00
+,total_e,2775.00
+,total_f,0.00
+,total_g,335150.00
+,total_h,0.00
+,change_order_additions,5150.00
+,change_order_deductions,0.00
+,line_1_original_contract_sum,330000.00
+,line_2_net_change_orders,5150.00
+,line_3_contract_sum_to_date,335150.00
+,line_4_completed_and_stored,335150.00
+,retainage_rate_percent,0.00
+,line_5a_retainage_on_work,0.00
+,line_5b_retainage_on_stored,0.00
+,line_5_retainage,0.00
+,line_6_earned_less_retainage,335150.00
+,previous_line_6,299137.50
+,line_7_previous_certificates,299137.50
+,line_8_current_payment_due,36102.50
+,line_9_balance_to_finish,0.00
+1,description,Shop drawings
+1,c_scheduled_value,12500.00
+1,d_previous,12500.00
+1,e_this_period,0.00
+1,f_stored,0.00
+1,g_total,12500.00
+1,percent_complete,100.00
+1,h_balance,0.00
+1,previous_d_plus_e,12500.00
+2,description,Structural steel
+2,c_scheduled_value,186300.00
+2,d_previous,186300.00
+2,e_this_period,0.00
+2,f_stored,0.00
+2,g_total,186300.00
+2,percent_complete,100.00
+2,h_balance,0.00
+2,previous_d_plus_e,186300.00
+3,description,Metal deck
+3,c_scheduled_value,54750.00
+3,d_previous,54750.00
+3,e_this_period,0.00
+3,f_stored,0.00
+3,g_total,54750.00
+3,percent_complete,100.00
+3,h_balance,0.00
+3,previous_d_plus_e,54750.00
+4,description,Stairs and rails
+4,c_scheduled_value,38200.00
+4,d_previous,36290.00
+4,e_this_period,1910.00
+4,f_stored,0.00
+4,g_total,38200.00
+4,percent_complete,100.00
+4,h_balance,0.00
+4,previous_d_plus_e,36290.00
+5,description,Field welding
+5,c_scheduled_value,29600.00
+5,d_previous,29600.00
+5,e_this_period,0.00
+5,f_stored,0.00
+5,g_total,29600.00
+5,percent_complete,100.00
+5,h_balance,0.00
+5,previous_d_plus_e,29600.00
+6,description,Touch-up paint
+6,c_scheduled_value,8650.00
+6,d_previous,7785.00
+6,e_this_period,865.00
+6,f_stored,0.00
+6,g_total,8650.00
+6,percent_complete,100.00
+6,h_balance,0.00
+6,previous_d_plus_e,7785.00
+CO1,description,Added lintels
+CO1,c_scheduled_value,5150.00
+CO1,d_previous,5150.00
+CO1,e_this_period,0.00
+CO1,f_stored,0.00
+CO1,g_total,5150.00
+CO1,percent_complete,100.00
+CO1,h_balance,0.00
+CO1,previous_d_plus_e,5150.00

@@ -1,0 +1,100 @@
+item_no,field,value
+,project,Invented Clinic
+,contractor,Example Plumbing Co. (invented)
+,owner,Example General Contractor (invented)
+,application_no,5
+,period_to,2026-05-31
+,currency,USD
+,total_c,242876.25
+,total_d,129602.50
+,total_e,57958.75
+,total_f,16805.25
+,total_g,204366.50
+,total_h,42760.00
+,change_order_additions,0.00
+,change_order_deductions,0.00
+,line_1_original_contract_sum,242876.25
+,line_2_net_change_orders,0.00
+,line_3_contract_sum_to_date,242876.25
+,line_4_completed_and_stored,204366.50
+,retainage_rate_percent,5.00
+,line_5a_retainage_on_work,9378.06
+,line_5b_retainage_on_stored,840.26
+,line_5_retainage,10218.32
+,line_6_earned_less_retainage,194148.18
+,previous_line_6,141101.83
+,line_7_previous_certificates,141101.83
+,line_8_current_payment_due,53046.35
+,line_9_balance_to_finish,48728.07
+1,description,Permits and mobilization
+1,c_scheduled_value,6750.00
+1,d_previous,6750.00
+1,e_this_period,0.00
+1,f_stored,0.00
+1,g_total,6750.00
+1,percent_complete,100.00
+1,h_balance,0.00
+1,previous_d_plus_e,6750.00
+2,description,Underground rough-in
+2,c_scheduled_value,42380.50
+2,d_previous,42380.50
+2,e_this_period,0.00
+2,f_stored,0.00
+2,g_total,42380.50
+2,percent_complete,100.00
+2,h_balance,0.00
+2,previous_d_plus_e,42380.50
+3,description,Above ground rough-in
+3,c_scheduled_value,71640.00
+3,d_previous,57312.00
+3,e_this_period,14328.00
+3,f_stored,0.00
+3,g_total,71640.00
+3,percent_complete,100.00
+3,h_balance,0.00
+3,previous_d_plus_e,57312.00
+4,description,Water heaters
+4,c_scheduled_value,18925.75
+4,d_previous,0.00
+4,e_this_period,18925.75
+4,f_stored,0.00
+4,g_total,18925.75
+4,percent_complete,100.00
+4,h_balance,0.00
+4,previous_d_plus_e,0.00
+5,description,Fixtures
+5,c_scheduled_value,33480.00
+5,d_previous,0.00
+5,e_this_period,8370.00
+5,f_stored,12555.00
+5,g_total,20925.00
+5,percent_complete,62.50
+5,h_balance,12555.00
+5,previous_d_plus_e,0.00
+6,description,Medical gas piping
+6,c_scheduled_value,57900.00
+6,d_previous,23160.00
+6,e_this_period,14475.00
+6,f_stored,4250.25
+6,g_total,41885.25
+6,percent_complete,72.34
+6,h_balance,20265.00
+6,previous_d_plus_e,23160.00
+7,description,Testing
+7,c_scheduled_value,9300.00
+7,d_previous,0.00
+7,e_this_period,1860.00
+7,f_stored,0.00
+7,g_total,1860.00
+7,percent_complete,20.00
+7,h_balance,7440.00
+7,previous_d_plus_e,0.00
+8,description,Closeout documents
+8,c_scheduled_value,2500.00
+8,d_previous,0.00
+8,e_this_period,0.00
+8,f_stored,0.00
+8,g_total,0.00
+8,percent_complete,0.00
+8,h_balance,2500.00
+8,previous_d_plus_e,0.00

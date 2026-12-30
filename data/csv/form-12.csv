@@ -1,0 +1,100 @@
+item_no,field,value
+,project,Invented Library Wing
+,contractor,Example Masonry Co. (invented)
+,owner,Example General Contractor (invented)
+,application_no,6
+,period_to,2026-08-31
+,currency,USD
+,total_c,356900.00
+,total_d,189340.00
+,total_e,76825.00
+,total_f,21525.00
+,total_g,287690.00
+,total_h,69210.00
+,change_order_additions,0.00
+,change_order_deductions,0.00
+,line_1_original_contract_sum,356900.00
+,line_2_net_change_orders,0.00
+,line_3_contract_sum_to_date,356900.00
+,line_4_completed_and_stored,266165.00
+,retainage_rate_percent,5.00
+,line_5a_retainage_on_work,13308.25
+,line_5b_retainage_on_stored,1076.25
+,line_5_retainage,14384.50
+,line_6_earned_less_retainage,251780.50
+,previous_line_6,193505.50
+,line_7_previous_certificates,193505.50
+,line_8_current_payment_due,58275.00
+,line_9_balance_to_finish,105119.50
+1,description,Mobilization
+1,c_scheduled_value,7200.00
+1,d_previous,7200.00
+1,e_this_period,0.00
+1,f_stored,0.00
+1,g_total,7200.00
+1,percent_complete,100.00
+1,h_balance,0.00
+1,previous_d_plus_e,7200.00
+2,description,Scaffolding
+2,c_scheduled_value,28600.00
+2,d_previous,22880.00
+2,e_this_period,2860.00
+2,f_stored,0.00
+2,g_total,25740.00
+2,percent_complete,90.00
+2,h_balance,2860.00
+2,previous_d_plus_e,22880.00
+3,description,Concrete block
+3,c_scheduled_value,96400.00
+3,d_previous,77120.00
+3,e_this_period,14460.00
+3,f_stored,0.00
+3,g_total,91580.00
+3,percent_complete,95.00
+3,h_balance,4820.00
+3,previous_d_plus_e,77120.00
+4,description,Face brick
+4,c_scheduled_value,143500.00
+4,d_previous,57400.00
+4,e_this_period,43050.00
+4,f_stored,21525.00
+4,g_total,121975.00
+4,percent_complete,85.00
+4,h_balance,21525.00
+4,previous_d_plus_e,57400.00
+5,description,Cast stone trim
+5,c_scheduled_value,31750.00
+5,d_previous,6350.00
+5,e_this_period,9525.00
+5,f_stored,0.00
+5,g_total,15875.00
+5,percent_complete,50.00
+5,h_balance,15875.00
+5,previous_d_plus_e,6350.00
+6,description,Grout and reinforcing
+6,c_scheduled_value,24300.00
+6,d_previous,17010.00
+6,e_this_period,4860.00
+6,f_stored,0.00
+6,g_total,21870.00
+6,percent_complete,90.00
+6,h_balance,2430.00
+6,previous_d_plus_e,17010.00
+7,description,Cleaning and pointing
+7,c_scheduled_value,18250.00
+7,d_previous,0.00
+7,e_this_period,0.00
+7,f_stored,0.00
+7,g_total,0.00
+7,percent_complete,0.00
+7,h_balance,18250.00
+7,previous_d_plus_e,0.00
+8,description,Expansion joints
+8,c_scheduled_value,6900.00
+8,d_previous,1380.00
+8,e_this_period,2070.00
+8,f_stored,0.00
+8,g_total,3450.00
+8,percent_complete,50.00
+8,h_balance,3450.00
+8,previous_d_plus_e,1380.00

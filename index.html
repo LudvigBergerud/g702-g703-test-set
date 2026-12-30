@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G702/G703 test set: 24 invented pay applications</title>
+<meta name="description" content="Free test data for software that reads or checks AIA-style G702/G703 pay applications. 12 forms add up, 12 hold one labelled mistake. JSON, CSV and Excel.">
+<link rel="canonical" href="https://ludvigbergerud.github.io/g702-g703-test-set/">
+<meta property="og:title" content="G702/G703 test set: 24 invented pay applications">
+<meta property="og:description" content="Free test data for software that reads or checks AIA-style G702/G703 pay applications. 12 forms add up, 12 hold one labelled mistake. JSON, CSV and Excel.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ludvigbergerud.github.io/g702-g703-test-set/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23173f5f'/%3E%3Cpath d='M4 5h8M4 8h8M4 11h5' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "G702/G703 test set: 24 invented pay applications", "description": "Free test data for software that reads or checks AIA-style G702/G703 pay applications. 12 forms add up, 12 hold one labelled mistake. JSON, CSV and Excel. All projects, companies and amounts are invented.", "url": "https://ludvigbergerud.github.io/g702-g703-test-set/", "sameAs": "https://github.com/LudvigBergerud/g702-g703-test-set", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "datePublished": "2026-12-30", "inLanguage": "en", "creator": {"@type": "Organization", "name": "PayAppCheck", "url": "https://payappcheck.com/"}, "keywords": ["G702", "G703", "pay application", "construction billing", "retainage", "synthetic data", "document AI", "test data"], "distribution": [{"@type": "DataDownload", "name": "Everything", "encodingFormat": "application/zip", "contentUrl": "https://github.com/LudvigBergerud/g702-g703-test-set/archive/refs/heads/main.zip"}, {"@type": "DataDownload", "name": "Summary of each form", "encodingFormat": "text/csv", "contentUrl": "https://ludvigbergerud.github.io/g702-g703-test-set/data/forms.csv"}, {"@type": "DataDownload", "name": "Lines of work", "encodingFormat": "text/csv", "contentUrl": "https://ludvigbergerud.github.io/g702-g703-test-set/data/lines.csv"}, {"@type": "DataDownload", "name": "Answers", "encodingFormat": "text/csv", "contentUrl": "https://ludvigbergerud.github.io/g702-g703-test-set/data/labels.csv"}]}</script>
+<style>
+:root { color-scheme: light; --ink: #1b2733; --soft: #51606e; --rule: #d5dde4; --sheet: #f3f6f8; --blue: #17507a; --bad: #a32018; --good: #1d6a41; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); background: #fff; font: 17px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
+header, main, footer { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 44px; display: grid; gap: 32px; }
+h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.12; letter-spacing: -.015em; margin: 0 0 16px; text-wrap: balance; }
+h2 { font-size: 25px; line-height: 1.25; margin: 60px 0 10px; }
+p, li { max-width: 68ch; }
+p { margin: 0 0 14px; }
+.lead { font-size: 20px; line-height: 1.5; }
+.soft, small { color: var(--soft); }
+a { color: var(--blue); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #f0a830; outline-offset: 2px; border-radius: 3px; }
+.go { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 22px 0 0; }
+.go a:first-child { background: var(--blue); color: #fff; text-decoration: none; padding: 12px 20px; border-radius: 6px; font-weight: 600; }
+.go a:first-child:hover { background: #103c5c; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; vertical-align: top; padding: 12px 14px 12px 0; border-top: 1px solid var(--rule); }
+thead th { border-top: 0; font-size: 14px; color: var(--soft); font-weight: 600; }
+.sample { background: var(--sheet); border-radius: 8px; padding: 18px 20px; align-self: start; }
+.sample caption { text-align: left; font-weight: 600; padding-bottom: 8px; }
+.sample th, .sample td { padding: 7px 0; }
+.sample td { text-align: right; }
+.sample th { font-weight: 400; }
+.sample p { margin: 12px 0 0; font-size: 15px; }
+#forms { font-size: 16px; }
+#forms tr[id] { scroll-margin-top: 12px; }
+#forms tr:target { background: #fff6df; }
+#forms th[scope=row] { width: 25%; }
+#forms small { display: block; font-weight: 400; font-size: 14px; line-height: 1.45; margin-top: 2px; }
+#forms small span { white-space: nowrap; }
+.state { white-space: nowrap; font-weight: 600; }
+.wrong .state, .was b { color: var(--bad); }
+.right .state, .is b { color: var(--good); }
+.rule { display: block; font-weight: 600; }
+.figures span { display: block; white-space: nowrap; }
+.none { color: var(--soft); }
+.files { white-space: nowrap; }
+.files a { display: inline-block; padding: 2px 0; margin-right: 10px; }
+pre { background: var(--sheet); border-radius: 8px; padding: 16px 18px; margin: 0 0 14px; max-width: 760px; font: 15px/1.5 Consolas, ui-monospace, Menlo, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+code { font: .93em Consolas, ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+.pair { display: grid; gap: 0 48px; }
+footer { margin-top: 64px; padding: 24px 20px 48px; border-top: 1px solid var(--rule); }
+@media (min-width: 900px) {
+  header { grid-template-columns: 1.5fr 1fr; gap: 56px; padding-top: 64px; }
+  .pair { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 899px) {
+  #forms thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #forms, #forms tbody, #forms tr, #forms th[scope=row], #forms td { display: block; width: auto; }
+  #forms tr { border-top: 1px solid var(--rule); padding: 16px 0; }
+  #forms th, #forms td { border: 0; padding: 0 0 6px; }
+  .figures .none { display: none; }
+  .files a { padding: 8px 14px 8px 0; margin-right: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+<div>
+<h1>G702/G703 test set: 24 invented pay applications</h1>
+<p class="lead">Free test data for software that reads or checks US construction pay applications. 12 forms add up. 12 hold one planted mistake, with the answer written down.</p>
+<p>Every project, company and amount is invented. AIA-style, not affiliated with the AIA.</p>
+<p class="go"><a href="https://github.com/LudvigBergerud/g702-g703-test-set/archive/refs/heads/main.zip">Download everything</a> <a href="https://github.com/LudvigBergerud/g702-g703-test-set">See it on GitHub</a></p>
+</div>
+<div class="sample">
+<table>
+<caption>One planted mistake: form-03, line 3</caption>
+<tr><th scope="row">D, work from before</th><td>19,560.00</td></tr>
+<tr><th scope="row">E, work this period</th><td>14,670.00</td></tr>
+<tr><th scope="row">F, stored materials</th><td>6,200.00</td></tr>
+<tr><th scope="row">G on the form</th><td class="was"><b>40,340.00</b></td></tr>
+<tr><th scope="row">G should be</th><td class="is"><b>40,430.00</b></td></tr>
+</table>
+<p>Two digits changed places. Does your program find it?</p>
+</div>
+</header>
+<main>
+<h2>The 24 forms</h2>
+<p>The forms come in pairs. Both twins are the same project, and only one of them has a mistake. The figures after a mistake follow from it, as they do in a spreadsheet, so exactly one rule breaks on each wrong form.</p>
+<table id="forms">
+<thead><tr><th scope="col">Form</th><th scope="col">Result</th><th scope="col">What it tests</th><th scope="col">The figure</th><th scope="col">Files</th></tr></thead>
+<tbody>
+<tr id="form-01" class="right">
+<th scope="row">form-01<small>Invented School Gym Floor, application 1, 7 lines. <span>Twin: <a href="#form-02">form-02</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. A first application, stored materials, 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-01.json" download aria-label="form-01 as JSON">JSON</a> <a href="data/csv/form-01.csv" download aria-label="form-01 as CSV">CSV</a> <a href="data/excel/form-01.xlsx" download aria-label="form-01 as Excel">Excel</a></td>
+</tr>
+<tr id="form-02" class="wrong">
+<th scope="row">form-02<small>Invented School Gym Floor, application 1, 7 lines. <span>Twin: <a href="#form-01">form-01</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Percent complete = G divided by C, on each line</span> Line item 3. The percent complete was typed as 66 instead of 60.</td>
+<td class="figures"><span class="was">Says <b>66.00%</b></span> <span class="is">Should be <b>60.00%</b></span></td>
+<td class="files"><a href="data/json/form-02.json" download aria-label="form-02 as JSON">JSON</a> <a href="data/csv/form-02.csv" download aria-label="form-02 as CSV">CSV</a> <a href="data/excel/form-02.xlsx" download aria-label="form-02 as Excel">Excel</a></td>
+</tr>
+<tr id="form-03" class="wrong">
+<th scope="row">form-03<small>Invented Office Fit-Out, application 3, 7 lines. <span>Twin: <a href="#form-04">form-04</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">G = D + E + F, on each line</span> Line item 3. Two digits of column G changed places: 40,430 became 40,340.</td>
+<td class="figures"><span class="was">Says <b>40,340.00</b></span> <span class="is">Should be <b>40,430.00</b></span></td>
+<td class="files"><a href="data/json/form-03.json" download aria-label="form-03 as JSON">JSON</a> <a href="data/csv/form-03.csv" download aria-label="form-03 as CSV">CSV</a> <a href="data/excel/form-03.xlsx" download aria-label="form-03 as Excel">Excel</a></td>
+</tr>
+<tr id="form-04" class="right">
+<th scope="row">form-04<small>Invented Office Fit-Out, application 3, 7 lines. <span>Twin: <a href="#form-03">form-03</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-04.json" download aria-label="form-04 as JSON">JSON</a> <a href="data/csv/form-04.csv" download aria-label="form-04 as CSV">CSV</a> <a href="data/excel/form-04.xlsx" download aria-label="form-04 as Excel">Excel</a></td>
+</tr>
+<tr id="form-05" class="wrong">
+<th scope="row">form-05<small>Invented Clinic, application 5, 8 lines. <span>Twin: <a href="#form-06">form-06</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">H = C minus G, on each line</span> Line item 6. The balance leaves out the stored materials: it is C less D and E, not C less G.</td>
+<td class="figures"><span class="was">Says <b>20,265.00</b></span> <span class="is">Should be <b>16,014.75</b></span></td>
+<td class="files"><a href="data/json/form-05.json" download aria-label="form-05 as JSON">JSON</a> <a href="data/csv/form-05.csv" download aria-label="form-05 as CSV">CSV</a> <a href="data/excel/form-05.xlsx" download aria-label="form-05 as Excel">Excel</a></td>
+</tr>
+<tr id="form-06" class="right">
+<th scope="row">form-06<small>Invented Clinic, application 5, 8 lines. <span>Twin: <a href="#form-05">form-05</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, amounts with cents, 5 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-06.json" download aria-label="form-06 as JSON">JSON</a> <a href="data/csv/form-06.csv" download aria-label="form-06 as CSV">CSV</a> <a href="data/excel/form-06.xlsx" download aria-label="form-06 as Excel">Excel</a></td>
+</tr>
+<tr id="form-07" class="right">
+<th scope="row">form-07<small>Invented Warehouse, application 2, 8 lines. <span>Twin: <a href="#form-08">form-08</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, a change order, 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-07.json" download aria-label="form-07 as JSON">JSON</a> <a href="data/csv/form-07.csv" download aria-label="form-07 as CSV">CSV</a> <a href="data/excel/form-07.xlsx" download aria-label="form-07 as Excel">Excel</a></td>
+</tr>
+<tr id="form-08" class="wrong">
+<th scope="row">form-08<small>Invented Warehouse, application 2, 8 lines. <span>Twin: <a href="#form-07">form-07</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Each column total = the sum of its lines</span> The total of column G leaves out the last line, the change order.</td>
+<td class="figures"><span class="was">Says <b>198,795.00</b></span> <span class="is">Should be <b>205,355.00</b></span></td>
+<td class="files"><a href="data/json/form-08.json" download aria-label="form-08 as JSON">JSON</a> <a href="data/csv/form-08.csv" download aria-label="form-08 as CSV">CSV</a> <a href="data/excel/form-08.xlsx" download aria-label="form-08 as Excel">Excel</a></td>
+</tr>
+<tr id="form-09" class="wrong">
+<th scope="row">form-09<small>Invented Bus Depot, application 4, 9 lines. <span>Twin: <a href="#form-10">form-10</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Total of column C = Line 3</span> Line item 6. Two digits of one scheduled value changed places, so column C no longer adds up to Line 3.</td>
+<td class="figures"><span class="was">Says <b>39,600.00</b></span> <span class="is">Should be <b>36,900.00</b></span></td>
+<td class="files"><a href="data/json/form-09.json" download aria-label="form-09 as JSON">JSON</a> <a href="data/csv/form-09.csv" download aria-label="form-09 as CSV">CSV</a> <a href="data/excel/form-09.xlsx" download aria-label="form-09 as Excel">Excel</a></td>
+</tr>
+<tr id="form-10" class="right">
+<th scope="row">form-10<small>Invented Bus Depot, application 4, 9 lines. <span>Twin: <a href="#form-09">form-09</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, change orders up and down, 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-10.json" download aria-label="form-10 as JSON">JSON</a> <a href="data/csv/form-10.csv" download aria-label="form-10 as CSV">CSV</a> <a href="data/excel/form-10.xlsx" download aria-label="form-10 as Excel">Excel</a></td>
+</tr>
+<tr id="form-11" class="right">
+<th scope="row">form-11<small>Invented Library Wing, application 6, 8 lines. <span>Twin: <a href="#form-12">form-12</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, 5 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-11.json" download aria-label="form-11 as JSON">JSON</a> <a href="data/csv/form-11.csv" download aria-label="form-11 as CSV">CSV</a> <a href="data/excel/form-11.xlsx" download aria-label="form-11 as Excel">Excel</a></td>
+</tr>
+<tr id="form-12" class="wrong">
+<th scope="row">form-12<small>Invented Library Wing, application 6, 8 lines. <span>Twin: <a href="#form-11">form-11</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Total of column G = Line 4</span> Line 4 leaves out the stored materials: it is the total of D and E, not of G.</td>
+<td class="figures"><span class="was">Says <b>266,165.00</b></span> <span class="is">Should be <b>287,690.00</b></span></td>
+<td class="files"><a href="data/json/form-12.json" download aria-label="form-12 as JSON">JSON</a> <a href="data/csv/form-12.csv" download aria-label="form-12 as CSV">CSV</a> <a href="data/excel/form-12.xlsx" download aria-label="form-12 as Excel">Excel</a></td>
+</tr>
+<tr id="form-13" class="right">
+<th scope="row">form-13<small>Invented Fire Station, application 3, 8 lines. <span>Twin: <a href="#form-14">form-14</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-13.json" download aria-label="form-13 as JSON">JSON</a> <a href="data/csv/form-13.csv" download aria-label="form-13 as CSV">CSV</a> <a href="data/excel/form-13.xlsx" download aria-label="form-13 as Excel">Excel</a></td>
+</tr>
+<tr id="form-14" class="wrong">
+<th scope="row">form-14<small>Invented Fire Station, application 3, 8 lines. <span>Twin: <a href="#form-13">form-13</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Line 5a = retainage rate times the totals of D and E</span> The form says 10 percent retainage, but Line 5a holds 5 percent.</td>
+<td class="figures"><span class="was">Says <b>10,705.50</b></span> <span class="is">Should be <b>21,411.00</b></span></td>
+<td class="files"><a href="data/json/form-14.json" download aria-label="form-14 as JSON">JSON</a> <a href="data/csv/form-14.csv" download aria-label="form-14 as CSV">CSV</a> <a href="data/excel/form-14.xlsx" download aria-label="form-14 as Excel">Excel</a></td>
+</tr>
+<tr id="form-15" class="wrong">
+<th scope="row">form-15<small>Invented Parking Garage, application 7, 11 lines. <span>Twin: <a href="#form-16">form-16</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Line 2 = change order additions minus deductions</span> The change order list says 4,500 in deductions. The credit is 5,400, and Line 2 has it right.</td>
+<td class="figures"><span class="was">Says <b>4,500.00</b></span> <span class="is">Should be <b>5,400.00</b></span></td>
+<td class="files"><a href="data/json/form-15.json" download aria-label="form-15 as JSON">JSON</a> <a href="data/csv/form-15.csv" download aria-label="form-15 as CSV">CSV</a> <a href="data/excel/form-15.xlsx" download aria-label="form-15 as Excel">Excel</a></td>
+</tr>
+<tr id="form-16" class="right">
+<th scope="row">form-16<small>Invented Parking Garage, application 7, 11 lines. <span>Twin: <a href="#form-15">form-15</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, change orders up and down, 5 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-16.json" download aria-label="form-16 as JSON">JSON</a> <a href="data/csv/form-16.csv" download aria-label="form-16 as CSV">CSV</a> <a href="data/excel/form-16.xlsx" download aria-label="form-16 as Excel">Excel</a></td>
+</tr>
+<tr id="form-17" class="wrong">
+<th scope="row">form-17<small>Invented Community Pool, application 4, 8 lines. <span>Twin: <a href="#form-18">form-18</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Line 7 = Line 6 of the previous application</span> Line 7 holds Line 4 of the previous application, before retainage. It should be its Line 6.</td>
+<td class="figures"><span class="was">Says <b>87,900.00</b></span> <span class="is">Should be <b>79,110.00</b></span></td>
+<td class="files"><a href="data/json/form-17.json" download aria-label="form-17 as JSON">JSON</a> <a href="data/csv/form-17.csv" download aria-label="form-17 as CSV">CSV</a> <a href="data/excel/form-17.xlsx" download aria-label="form-17 as Excel">Excel</a></td>
+</tr>
+<tr id="form-18" class="right">
+<th scope="row">form-18<small>Invented Community Pool, application 4, 8 lines. <span>Twin: <a href="#form-17">form-17</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, amounts with cents, 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-18.json" download aria-label="form-18 as JSON">JSON</a> <a href="data/csv/form-18.csv" download aria-label="form-18 as CSV">CSV</a> <a href="data/excel/form-18.xlsx" download aria-label="form-18 as Excel">Excel</a></td>
+</tr>
+<tr id="form-19" class="right">
+<th scope="row">form-19<small>Invented Dormitory, application 2, 7 lines. <span>Twin: <a href="#form-20">form-20</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-19.json" download aria-label="form-19 as JSON">JSON</a> <a href="data/csv/form-19.csv" download aria-label="form-19 as CSV">CSV</a> <a href="data/excel/form-19.xlsx" download aria-label="form-19 as Excel">Excel</a></td>
+</tr>
+<tr id="form-20" class="wrong">
+<th scope="row">form-20<small>Invented Dormitory, application 2, 7 lines. <span>Twin: <a href="#form-19">form-19</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">D = last month&#x27;s D + E, on each line</span> Line item 3. Column D is 3,000 more than D plus E on the previous application.</td>
+<td class="figures"><span class="was">Says <b>12,240.00</b></span> <span class="is">Should be <b>9,240.00</b></span></td>
+<td class="files"><a href="data/json/form-20.json" download aria-label="form-20 as JSON">JSON</a> <a href="data/csv/form-20.csv" download aria-label="form-20 as CSV">CSV</a> <a href="data/excel/form-20.xlsx" download aria-label="form-20 as Excel">Excel</a></td>
+</tr>
+<tr id="form-21" class="right">
+<th scope="row">form-21<small>Invented Museum Storage, application 8, 7 lines. <span>Twin: <a href="#form-22">form-22</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. A change order, a last application with all retainage released.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-21.json" download aria-label="form-21 as JSON">JSON</a> <a href="data/csv/form-21.csv" download aria-label="form-21 as CSV">CSV</a> <a href="data/excel/form-21.xlsx" download aria-label="form-21 as Excel">Excel</a></td>
+</tr>
+<tr id="form-22" class="wrong">
+<th scope="row">form-22<small>Invented Museum Storage, application 8, 7 lines. <span>Twin: <a href="#form-21">form-21</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Line 8 = Line 6 minus Line 7</span> Two digits of the payment due changed places: 36,012.50 became 36,102.50.</td>
+<td class="figures"><span class="was">Says <b>36,102.50</b></span> <span class="is">Should be <b>36,012.50</b></span></td>
+<td class="files"><a href="data/json/form-22.json" download aria-label="form-22 as JSON">JSON</a> <a href="data/csv/form-22.csv" download aria-label="form-22 as CSV">CSV</a> <a href="data/excel/form-22.xlsx" download aria-label="form-22 as Excel">Excel</a></td>
+</tr>
+<tr id="form-23" class="wrong">
+<th scope="row">form-23<small>Invented Water Plant, application 5, 14 lines. <span>Twin: <a href="#form-24">form-24</a></span></small></th>
+<td class="state">One mistake</td>
+<td class="tests"><span class="rule">Line 9 = Line 3 minus Line 6</span> Line 9 is Line 3 less Line 4. The retainage still to come is left out.</td>
+<td class="figures"><span class="was">Says <b>230,137.75</b></span> <span class="is">Should be <b>284,751.55</b></span></td>
+<td class="files"><a href="data/json/form-23.json" download aria-label="form-23 as JSON">JSON</a> <a href="data/csv/form-23.csv" download aria-label="form-23 as CSV">CSV</a> <a href="data/excel/form-23.xlsx" download aria-label="form-23 as Excel">Excel</a></td>
+</tr>
+<tr id="form-24" class="right">
+<th scope="row">form-24<small>Invented Water Plant, application 5, 14 lines. <span>Twin: <a href="#form-23">form-23</a></span></small></th>
+<td class="state">Adds up</td>
+<td class="tests">Must raise no alarm. Stored materials, a change order, amounts with cents, 10 percent retainage.</td>
+<td class="figures"><span class="none">All figures right</span></td>
+<td class="files"><a href="data/json/form-24.json" download aria-label="form-24 as JSON">JSON</a> <a href="data/csv/form-24.csv" download aria-label="form-24 as CSV">CSV</a> <a href="data/excel/form-24.xlsx" download aria-label="form-24 as Excel">Excel</a></td>
+</tr>
+</tbody>
+</table>
+
+<h2>How to test with it</h2>
+<ol>
+<li>Give your program the Excel or JSON file of each form. The answer is not in the JSON.</li>
+<li>To score a reader, compare what it read with the CSV file. It holds one printed figure in each row: the item number, the name of the field and the value.</li>
+<li>To score a checker, compare what it reports with <a href="data/labels.csv" download>labels.csv</a>. A perfect score is 12 mistakes found and no alarm on the 12 right forms.</li>
+</ol>
+<p>In the Excel files, the sheet <code>Other figures</code> holds the change orders and the previous application. The mistakes in form-15, form-17 and form-20 can only be proved with it. The Excel form also has a check row under Line 9 that gives some answers away. Leave that row out if your program reads text.</p>
+
+<h2>The rules, and the form that breaks each one</h2>
+<p>The letters are columns of the G703, the lines are lines of the G702. Every field is explained in <a href="https://github.com/LudvigBergerud/g702-g703-test-set/blob/main/DATA.md">DATA.md</a>.</p>
+<table>
+<thead><tr><th scope="col">Rule</th><th scope="col">Broken in</th></tr></thead>
+<tbody>
+<tr><td>G = D + E + F, on each line</td><td><a href="#form-03">form-03</a></td></tr>
+<tr><td>Percent complete = G divided by C, on each line</td><td><a href="#form-02">form-02</a></td></tr>
+<tr><td>H = C minus G, on each line</td><td><a href="#form-05">form-05</a></td></tr>
+<tr><td>D = last month&#x27;s D + E, on each line</td><td><a href="#form-20">form-20</a></td></tr>
+<tr><td>Each column total = the sum of its lines</td><td><a href="#form-08">form-08</a></td></tr>
+<tr><td>Total of column C = Line 3</td><td><a href="#form-09">form-09</a></td></tr>
+<tr><td>Total of column G = Line 4</td><td><a href="#form-12">form-12</a></td></tr>
+<tr><td>Line 2 = change order additions minus deductions</td><td><a href="#form-15">form-15</a></td></tr>
+<tr><td>Line 5a = retainage rate times the totals of D and E</td><td><a href="#form-14">form-14</a></td></tr>
+<tr><td>Line 7 = Line 6 of the previous application</td><td><a href="#form-17">form-17</a></td></tr>
+<tr><td>Line 8 = Line 6 minus Line 7</td><td><a href="#form-22">form-22</a></td></tr>
+<tr><td>Line 9 = Line 3 minus Line 6</td><td><a href="#form-23">form-23</a></td></tr>
+<tr><td>Line 3 = Line 1 + Line 2</td><td>No mistake planted</td></tr>
+<tr><td>Line 5b = retainage rate times the total of F</td><td>No mistake planted</td></tr>
+<tr><td>Line 5 = Line 5a + Line 5b</td><td>No mistake planted</td></tr>
+<tr><td>Line 6 = Line 4 minus Line 5</td><td>No mistake planted</td></tr>
+</tbody>
+</table>
+
+<h2>All forms in one file</h2>
+<ul>
+<li><a href="data/forms.csv" download>forms.csv</a>: one row for each form, with the summary and the column totals</li>
+<li><a href="data/lines.csv" download>lines.csv</a>: one row for each line of work</li>
+<li><a href="data/labels.csv" download>labels.csv</a>: the answers</li>
+<li><a href="blank-form.xlsx" download>blank-form.xlsx</a>: the Excel form without figures</li>
+</ul>
+
+<h2>Prove it yourself</h2>
+<pre>git clone https://github.com/LudvigBergerud/g702-g703-test-set
+cd g702-g703-test-set
+python check.py</pre>
+<p><code>check.py</code> works out every figure again. It finds nothing wrong on the 12 right forms, and on the other 12 only the mistake in <code>labels.csv</code>. It needs nothing but Python. With openpyxl installed it reads the Excel files too.</p>
+
+<h2>What is not in it</h2>
+<p>No PDF files, no scans and no odd layouts. The forms are small, 7 to 14 lines. We chose the mistakes, so the set says nothing about how often each one happens in real life.</p>
+
+<div class="pair">
+<section>
+<h2>Licence</h2>
+<p>The data and the Excel files are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Use them for anything, and name PayAppCheck as the source. The scripts are free to use without conditions (CC0).</p>
+</section>
+<section>
+<h2>How to cite</h2>
+<p>PayAppCheck (2026). <cite>G702/G703 test set: 24 invented pay applications</cite> [Data set]. https://ludvigbergerud.github.io/g702-g703-test-set/</p>
+</section>
+</div>
+</main>
+<footer>
+<p>Made by <a href="https://payappcheck.com/">PayAppCheck</a>. We make and sell software for these forms. There is a <a href="https://payappcheck.com/guides/g702-g703-excel-template">free G702/G703 Excel template</a> and a <a href="https://payappcheck.com/check">pay application checker</a>.</p>
+<p class="soft">The forms and the scripts were made with help from an AI tool, and check.py works out every figure again. AIA-style, not affiliated with the AIA. Test data, not legal or accounting advice.</p>
+</footer>
+</body>
+</html>
