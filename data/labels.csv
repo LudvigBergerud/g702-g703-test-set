@@ -1,0 +1,25 @@
+form_id,ties,twin,check_that_fails,item_no,wrong_field,printed,correct,what_happened
+form-01,yes,form-02,,,,,,
+form-02,no,form-01,row_percent,3,percent_complete,66.00,60.00,The percent complete was typed as 66 instead of 60.
+form-03,no,form-04,row_total,3,g_total,40340.00,40430.00,"Two digits of column G changed places: 40,430 became 40,340."
+form-04,yes,form-03,,,,,,
+form-05,no,form-06,row_balance,6,h_balance,20265.00,16014.75,"The balance leaves out the stored materials: it is C less D and E, not C less G."
+form-06,yes,form-05,,,,,,
+form-07,yes,form-08,,,,,,
+form-08,no,form-07,column_total,,total_g,198795.00,205355.00,"The total of column G leaves out the last line, the change order."
+form-09,no,form-10,column_c_to_line_3,6,c_scheduled_value,39600.00,36900.00,"Two digits of one scheduled value changed places, so column C no longer adds up to Line 3."
+form-10,yes,form-09,,,,,,
+form-11,yes,form-12,,,,,,
+form-12,no,form-11,column_g_to_line_4,,line_4_completed_and_stored,266165.00,287690.00,"Line 4 leaves out the stored materials: it is the total of D and E, not of G."
+form-13,yes,form-14,,,,,,
+form-14,no,form-13,retainage_on_work,,line_5a_retainage_on_work,10705.50,21411.00,"The form says 10 percent retainage, but Line 5a holds 5 percent."
+form-15,no,form-16,change_orders_to_line_2,,change_order_deductions,4500.00,5400.00,"The change order list says 4,500 in deductions. The credit is 5,400, and Line 2 has it right."
+form-16,yes,form-15,,,,,,
+form-17,no,form-18,line_7_previous,,line_7_previous_certificates,87900.00,79110.00,"Line 7 holds Line 4 of the previous application, before retainage. It should be its Line 6."
+form-18,yes,form-17,,,,,,
+form-19,yes,form-20,,,,,,
+form-20,no,form-19,column_d_previous,3,d_previous,12240.00,9240.00,"Column D is 3,000 more than D plus E on the previous application."
+form-21,yes,form-22,,,,,,
+form-22,no,form-21,line_8_payment_due,,line_8_current_payment_due,36102.50,36012.50,"Two digits of the payment due changed places: 36,012.50 became 36,102.50."
+form-23,no,form-24,line_9_balance,,line_9_balance_to_finish,230137.75,284751.55,Line 9 is Line 3 less Line 4. The retainage still to come is left out.
+form-24,yes,form-23,,,,,,
